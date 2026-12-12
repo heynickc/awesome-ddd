@@ -353,6 +353,7 @@ The term was coined by Eric Evans in his book of the same title.
 - [Node API Boilerplate](https://github.com/talyssonoc/node-api-boilerplate) - NodeJS web API boilerplate for DDD and Clean Architecture applications.
 - [nestjs-hexagonal](https://github.com/Softtor/nestjs-hexagonal) - Claude Code plugin for building NestJS bounded contexts with Hexagonal Architecture, DDD, CQRS, and event-driven patterns.
 - [Bounda](https://github.com/bounda-dev/bounda) - Event sourcing and CQRS for TypeScript without the ceremony.
+- [Solid Objects](https://github.com/cardmagic/solid-objects-js) - SQL-backed virtual actors for TypeScript and Node.js inside your existing SQLite, PostgreSQL, or MySQL database: ordered commands per entity, idempotent effects, transactional follow-up work, and per-entity timers.
 
 ### JVM
 - [akka-ddd](https://github.com/pawelkaczor/akka-ddd) - Reusable artifacts for building applications on top of the Akka platform following CQRS/DDDD-based approach.
