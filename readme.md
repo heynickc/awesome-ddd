@@ -353,6 +353,7 @@ The term was coined by Eric Evans in his book of the same title.
 - [Node API Boilerplate](https://github.com/talyssonoc/node-api-boilerplate) - NodeJS web API boilerplate for DDD and Clean Architecture applications.
 - [nestjs-hexagonal](https://github.com/Softtor/nestjs-hexagonal) - Claude Code plugin for building NestJS bounded contexts with Hexagonal Architecture, DDD, CQRS, and event-driven patterns.
 - [Bounda](https://github.com/bounda-dev/bounda) - Event sourcing and CQRS for TypeScript without the ceremony.
+- [Kumiko](https://github.com/CosmicDriftGameStudio/kumiko-framework) - Event-sourced backend framework for business software in TypeScript: schema, auth, roles, audit log, multi-tenancy and realtime from one feature declaration.
 
 ### JVM
 - [akka-ddd](https://github.com/pawelkaczor/akka-ddd) - Reusable artifacts for building applications on top of the Akka platform following CQRS/DDDD-based approach.
