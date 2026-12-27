@@ -283,6 +283,7 @@ The term was coined by Eric Evans in his book of the same title.
 - [DDD Wish List](https://github.com/franzose/symfony-ddd-wishlist) - A sample application in PHP built with Symfony 3 and Vue.js.
 - [DDD Playground](https://github.com/jorge07/ddd-playground/) - Sample implementation in PHP.
 - [Eric Evans DDD Cargo Sample](https://github.com/codeliner/php-ddd-cargo-sample) - PHP 7 Version of the cargo sample used in Eric Evans DDD book
+- [Prospecter](https://github.com/SO-LEAN/prospecterapp) - B2B prospecting application in PHP 8.5 and Symfony 8: bounded contexts in a framework-free core, anticorruption layers, CQRS, Gherkin scenarios, and integration events through a transactional outbox, serverless on AWS.
 - [Shop Cart in PHP](https://github.com/simara-svatopluk/cart) - Sample project that demonstrates how simple shop cart can look like. Domain objects,Doctrine integration.,TDD,layers,unit testing
 - [Symfony 5 DDD ES CQRS backend](https://github.com/jorge07/symfony-5-es-cqrs-boilerplate) - DDD, CQRS and Event Sourcing app using Symfony and PHP 8.
 
