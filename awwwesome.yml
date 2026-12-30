@@ -1,0 +1,7 @@
+source: readme.md
+description: Resources about DDD, CQRS, Event Sourcing and Event Storming
+read:
+  hide:
+    - Contents
+theme:
+  name: classic
